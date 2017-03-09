@@ -2,8 +2,8 @@
 
 ## Installation
 
-* via SVG
-* [Webfont version]() `depreceated`
+* [via SVG](/allienworks/cryptocoins/wiki/SVG-version)
+* [Webfont version](/allienworks/cryptocoins/wiki/Webfont-version) `depreceated`
 
 ## FAQ
 
