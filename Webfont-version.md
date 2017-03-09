@@ -2,8 +2,6 @@
 
 ---
 
-# Webfont version
-
 First download Cryptocoins and extract its contents.
 
 Webfont is ideal when you want to use majority of Cryptocoins icons. Copy "fonts" folder and "cryptocoins.css" styles to your project and link Cryptocoins CSS in your project (you can optionally include also "cryptocoins-colors.css" if you want to use predefined colors):
