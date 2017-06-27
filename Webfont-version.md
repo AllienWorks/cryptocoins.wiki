@@ -1,4 +1,4 @@
-**Note:** Since v2.2 webfont version isn't regularly released anymore. This guide is rather for those using <v2.1.
+> **Note:** Since v2.2 webfont version isn't regularly released anymore. This guide is rather for those using <v2.1.
 
 ---
 
