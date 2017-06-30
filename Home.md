@@ -7,7 +7,7 @@
 
 ## Tips
 
-* [Learn how to generate webfont by yourself](https://allien.work/blog/howto-generate-icon-webfont) – it's even better when you only include those you really need.
+* [Learn how to generate webfont by yourself](https://allien.work/blog/howto-generate-icon-webfont) (external link) – it's even better when you only include those you really need.
 
 ## Contribute
 
