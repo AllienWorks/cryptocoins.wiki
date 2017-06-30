@@ -1,5 +1,3 @@
-# Cryptocoins Wiki
-
 ![Cryptocoins Preview](https://raw.githubusercontent.com/allienworks/cryptocoins/master/cryptocoins-preview.png)
 
 ## Installation
