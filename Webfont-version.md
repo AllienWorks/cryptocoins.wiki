@@ -12,10 +12,10 @@ Webfont is ideal when you want to use majority of Cryptocoins icons. Copy `webfo
 
 Then insert your icons in HTML, e.g.:
 
-> Cryptocoins targets any element beginning with `cc-` class. You can use `<i>`, `<div>` or whatever you want.
+> Cryptocoins targets any element with `cc` class. You can use `<i>`, `<div>` or whatever you want.
 
 ``` html
-<i class="cc-BTC"></i>
+<i class="cc BTC"></i>
 ```
 
 If you're familiar with Font Awesome, it's pretty much the same.
